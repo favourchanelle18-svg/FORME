@@ -1,0 +1,38 @@
+FORME WEBSITE — STARTER FILES
+
+This folder contains the actual website code:
+- index.html
+- styles.css
+- script.js
+
+WINDOWS SETUP:
+1. Download FORME-site-v1.zip.
+2. Open File Explorer (yellow folder icon on the taskbar).
+3. Click Downloads on the left.
+4. Right-click FORME-site-v1.zip.
+5. Choose Extract All, then click Extract.
+6. Open Visual Studio Code.
+7. In VS Code, click File (top-left) > Open Folder.
+8. Choose the extracted FORME-site-v1 folder and click Select Folder.
+9. In the left Explorer panel, click index.html to view its code.
+10. Right-click index.html in the Explorer panel and choose Open with Live Server.
+11. Edge should open the website.
+
+IMPORTANT:
+- Keep all three code files together in the same folder.
+- The images and fonts load from the internet.
+- Replace YOUR-EMAIL@example.com in index.html before publishing.
+- The sample article headlines are design placeholders, not verified journalism.
+- Check image licences/terms and business/media requirements before public commercial use.
+
+GITHUB PAGES:
+1. Sign into GitHub.
+2. Create a new public repository named forme-magazine.
+3. In the repository, choose Add file > Upload files.
+4. Open the extracted folder on your computer and select index.html, styles.css and script.js.
+5. Drag those three files into GitHub's upload area.
+6. Click Commit changes.
+7. Open Settings > Pages.
+8. Under Build and deployment, choose Deploy from a branch.
+9. Choose main and /(root), then Save.
+10. Wait for GitHub Pages to publish and use the Visit site link shown on that page.

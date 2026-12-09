@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FORME is an independent international fashion media platform.">
+  <title>FORME — Fashion moves. We document it.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar"><span>INDEPENDENT FASHION & CULTURE</span><span>ISSUE 001 · GLOBAL PERSPECTIVES</span></div>
+  <header class="header">
+    <a class="logo" href="#">FORME<span>.</span></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#latest">LATEST</a><a href="#departments">RUNWAY</a><a href="#departments">BEAUTY</a><a href="#departments">CULTURE</a><a href="#about">ABOUT</a>
+    </nav>
+    <a class="contact-top" href="#contact">CONTACT ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow"><i></i> THE NEW PERSPECTIVE</p>
+        <h1>Fashion moves.<br><em>We document it.</em></h1>
+        <p class="intro">An independent perspective on the people, ideas and creative movements shaping the world of fashion.</p>
+        <a class="underlink" href="#latest">EXPLORE THE EDITION <b>↗</b></a>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1600&q=85" alt="Fashion editorial portrait">
+        <span>FORME EDITION 001 / THE WORLD IN FOCUS</span>
+      </div>
+    </section>
+
+    <div class="marquee">FASHION <b>✳</b> BEAUTY <b>✳</b> CULTURE <b>✳</b> PEOPLE <b>✳</b> INDUSTRY <b>✳</b> FASHION <b>✳</b></div>
+
+    <section class="section" id="latest">
+      <div class="section-head"><div><p class="eyebrow">THE EDITORIAL</p><h2>In the <em>frame.</em></h2></div><p>Stories, perspectives and conversations from across the fashion landscape.</p></div>
+      <div class="filters">
+        <button class="active" data-filter="all">ALL STORIES</button><button data-filter="runway">RUNWAY</button><button data-filter="beauty">BEAUTY</button><button data-filter="culture">CULTURE</button><button data-filter="people">PEOPLE</button><button data-filter="industry">INDUSTRY</button>
+      </div>
+      <div class="cards">
+        <article class="card featured" data-category="runway"><a class="photo" href="#story1"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1300&q=85" alt="Fashion editorial"><span>↗</span></a><div class="meta"><b>RUNWAY</b><span>EDITORIAL NOTE 001</span></div><h3>The changing language of contemporary fashion</h3><p>Exploring the silhouettes, ideas and creative voices redefining the visual conversation.</p></article>
+        <article class="card" data-category="culture"><a class="photo" href="#story2"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85" alt="Fashion portrait"><span>↗</span></a><div class="meta"><b>CULTURE</b><span>STYLE FILE</span></div><h3>Personal style as a point of view</h3><p>How individual expression becomes part of a wider cultural conversation.</p></article>
+        <article class="card" data-category="beauty"><a class="photo" href="#story3"><img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=85" alt="Beauty still life"><span>↗</span></a><div class="meta"><b>BEAUTY</b><span>THE BEAUTY EDIT</span></div><h3>The art of the beauty ritual</h3><p>A closer look at the objects, textures and routines shaping modern beauty culture.</p></article>
+        <article class="card" data-category="people"><a class="photo" href="#story4"><img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&w=900&q=85" alt="Fashion atelier"><span>↗</span></a><div class="meta"><b>PEOPLE</b><span>CREATIVE SPOTLIGHT</span></div><h3>Inside the creative process</h3><p>Celebrating the imagination and craft behind the finished image.</p></article>
+        <article class="card" data-category="industry"><a class="photo" href="#story5"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Fashion retail scene"><span>↗</span></a><div class="meta"><b>INDUSTRY</b><span>THE BIG PICTURE</span></div><h3>Fashion is more than what we wear</h3><p>Looking at the people, businesses and decisions behind the industry.</p></article>
+        <article class="card" data-category="runway"><a class="photo" href="#story6"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85" alt="Street fashion"><span>↗</span></a><div class="meta"><b>RUNWAY</b><span>GLOBAL VIEW</span></div><h3>A global conversation in style</h3><p>Fashion's most interesting ideas rarely stop at borders.</p></article>
+      </div>
+      <p class="empty" hidden>No stories in this category yet.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-photo"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion garments"></div>
+      <div class="about-copy"><p class="eyebrow">A NOTE ON FORME</p><h2>A wider lens on <em>fashion.</em></h2><p>FORME is an independent international fashion media platform exploring the creativity, people and movements shaping contemporary fashion and beauty.</p><p>Through editorial storytelling, industry coverage, interviews and visual culture, we bring together established fashion houses, emerging designers and audiences curious about what comes next.</p><a class="underlink" href="#contact">GET TO KNOW US <b>↗</b></a></div>
+    </section>
+
+    <section class="section departments" id="departments">
+      <div class="section-head"><div><p class="eyebrow">FIVE PERSPECTIVES</p><h2>Explore the <em>world.</em></h2></div><p>One industry. Many stories. Always evolving.</p></div>
+      <div class="dept-list"><a href="#latest"><span>01</span><strong>Runway</strong><small>Collections / Fashion weeks</small><b>↗</b></a><a href="#latest"><span>02</span><strong>Beauty</strong><small>Beauty culture / The latest</small><b>↗</b></a><a href="#latest"><span>03</span><strong>Culture</strong><small>Celebrity style / Ideas</small><b>↗</b></a><a href="#latest"><span>04</span><strong>People</strong><small>Interviews / Creative voices</small><b>↗</b></a><a href="#latest"><span>05</span><strong>Industry</strong><small>Business / Perspectives</small><b>↗</b></a></div>
+    </section>
+
+    <section class="contact" id="contact"><p class="eyebrow">LET'S START A CONVERSATION</p><h2>Have a story <em>for us?</em></h2><p>For editorial ideas, interview proposals and general enquiries, get in touch.</p><a href="mailto:YOUR-EMAIL@example.com">CONTACT THE EDITORIAL TEAM ↗</a><small>Replace the placeholder email before publishing.</small></section>
+  </main>
+  <footer><a class="logo" href="#">FORME<span>.</span></a><p>Fashion moves. We document it.</p><div class="foot-bottom"><span>© <span id="year"></span> FORME. Independent fashion media.</span><a href="#">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
