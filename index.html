@@ -1,25 +1,48 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FORME is an independent international fashion media platform.">
-  <title>FORME — Fashion moves. We document it.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="FORME is an independent international fashion and beauty publication exploring runway, designers, personal style, beauty, culture and the business of fashion.">
+
+<meta name="theme-color" content="#f2eee7">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<title>FORME — Independent Fashion & Beauty Publication</title>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="FORME — Fashion moves. We document it.">
+<meta property="og:description" content="An independent perspective on the people, ideas and creative movements shaping fashion.">
+<meta property="og:url" content="https://favourchanelle18-svg.github.io/FORME/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1600&q=85">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FORME — Fashion moves. We document it.">
+<meta name="twitter:description" content="Independent fashion, beauty and culture.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1600&q=85">
 </head>
 <body>
   <div class="topbar"><span>INDEPENDENT FASHION & CULTURE</span><span>ISSUE 001 · GLOBAL PERSPECTIVES</span></div>
-  <header class="header">
-    <a class="logo" href="#">FORME<span>.</span></a>
-    <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#latest">LATEST</a><a href="#departments">RUNWAY</a><a href="#departments">BEAUTY</a><a href="#departments">CULTURE</a><a href="#about">ABOUT</a>
-    </nav>
-    <a class="contact-top" href="#contact">CONTACT ↗</a>
-  </header>
+ <header class="header">
+  <a class="logo" href="index.html">FORME<span>.</span></a>
+
+  <button
+    class="menu"
+    type="button"
+    aria-label="Open menu"
+    aria-expanded="false"
+    aria-controls="main-nav"
+  >☰</button>
+
+  <nav class="nav" id="main-nav">
+    <a href="#latest">LATEST</a>
+    <a href="#latest" data-filter-link="runway">RUNWAY</a>
+    <a href="#latest" data-filter-link="beauty">BEAUTY</a>
+    <a href="#latest" data-filter-link="culture">CULTURE</a>
+    <a href="#about">ABOUT</a>
+  </nav>
+
+  <a class="contact-top" href="#contact">CONTACT ↗</a>
+</header>
 
   <main>
     <section class="hero">
@@ -46,6 +69,16 @@
     </div>
     <p>Stories, perspectives and conversations from across the fashion landscape.</p>
   </div>
+
+  <div class="story-search">
+  <span>⌕</span>
+  <input
+    type="search"
+    id="storySearch"
+    placeholder="Search stories, topics and perspectives..."
+    aria-label="Search editorial stories"
+  >
+</div>
 
   <div class="filters">
     <button class="active" data-filter="all">ALL STORIES</button>
@@ -89,7 +122,7 @@
     </article>
 
     <article class="card" data-category="people">
-      <a class="photo" href="#story4">
+      <a class="photo" href="story4.html">
         <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&w=900&q=85" alt="Fashion atelier">
         <span>↗</span>
       </a>
@@ -99,7 +132,7 @@
     </article>
 
     <article class="card" data-category="industry">
-      <a class="photo" href="#story5">
+      <a class="photo" href="story5.html">
         <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Fashion retail scene">
         <span>↗</span>
       </a>
@@ -109,7 +142,7 @@
     </article>
 
     <article class="card" data-category="runway">
-      <a class="photo" href="#story6">
+      <a class="photo" href="story6.html">
         <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85" alt="Street fashion">
         <span>↗</span>
       </a>
@@ -139,31 +172,35 @@
   </div>
 
   <div class="dept-list">
-    <a href="#latest">
+    <a href="#latest" data-filter-link="runway">
       <span>01</span>
       <strong>Runway</strong>
       <small>Fashion weeks / Collections / Reviews</small>
       <b>↗</b>
     </a>
+
     <a href="#latest">
       <span>02</span>
       <strong>Style</strong>
       <small>Luxury fashion / Celebrity style / Trends</small>
       <b>↗</b>
     </a>
-    <a href="#latest">
+
+    <a href="#latest" data-filter-link="beauty">
       <span>03</span>
       <strong>Beauty</strong>
       <small>Beauty houses / New launches / Culture</small>
       <b>↗</b>
     </a>
-    <a href="#latest">
+
+    <a href="#latest" data-filter-link="culture">
       <span>04</span>
       <strong>Culture</strong>
       <small>Fashion / Entertainment / Creative expression</small>
       <b>↗</b>
     </a>
-    <a href="#latest">
+
+    <a href="#latest" data-filter-link="industry">
       <span>05</span>
       <strong>Industry</strong>
       <small>Designers / Interviews / Modelling / Business</small>
